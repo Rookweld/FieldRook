@@ -12,7 +12,7 @@ Built by **[ROOKWELD](https://rookweld.com)** · Open source · Designed for rea
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-725070?style=flat-square)](LICENSE)
 ![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%2F11-ef725e?style=flat-square)
-[![Pre-release: v0.6.0-rc.2](https://img.shields.io/badge/Pre--release-v0.6.0--rc.2-ccf46a?style=flat-square)](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.2)
+[![Windows test candidate: v0.6.0-rc.5](https://img.shields.io/badge/Windows%20test%20candidate-v0.6.0--rc.5-ccf46a?style=flat-square)](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.5)
 ![Local-first](https://img.shields.io/badge/Approach-Local--first-75465d?style=flat-square)
 
 [**Evidence Trials (live demo)**](https://rookweld.github.io/FieldRook/) · [**See the workstation**](#the-workstation) · [**How it works**](#from-symptom-to-evidence) · [**Get started**](#get-started) · [**Safety**](#safety-is-part-of-the-product) · [**Field Kit**](#the-field-kit)
@@ -150,20 +150,21 @@ Collection is not silently uploaded. Some elevated collection categories have no
 
 ## Get started
 
-### Latest Windows desktop pre-release — v0.6.0-rc.2 (published November 17, 2026)
+### Current public Windows test candidate — v0.6.0-rc.5
 
-The newest Windows desktop package is **[v0.6.0-rc.2](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.2)**. It includes the Field Kit dock, Evidence Lens and Network Lab, plus **M030 local-model reliability and security fixes**: cache recovery, fast cancellation during Ollama probes, honest API-style reporting and loopback-only probe validation. This is a **pre-release**, not a stable or independently certified build.
+**[FieldRook v0.6.0-rc.5](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.5)** is the current public Windows pre-release. It is an unsigned test candidate, not a stable production release.
 
-- [FieldRook-0.6.0-rc.2.zip](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.2/FieldRook-0.6.0-rc.2.zip) — portable Windows desktop app; extract the whole folder and run `FieldRook.exe`.
-- [SHA256SUMS.txt](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.2/SHA256SUMS.txt) — release checksum manifest.
-- [BOM.txt](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.2/BOM.txt) — exact toolchain, source commit and hashes.
-- [RELEASE_VALIDATION.md](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.2/RELEASE_VALIDATION.md) — verified test results and remaining limitations.
+- [Windows per-user installer](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.5/FieldRook-Setup-0.6.0-rc.5.exe).
+- [Portable ZIP](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.5/FieldRook-0.6.0-rc.5.zip). Extract the complete archive and launch `FieldRook.exe`.
+- [SHA-256 for both downloads](https://github.com/Rookweld/FieldRook/releases/download/v0.6.0-rc.5/INSTALLER_SHA256.txt).
 
-Keep the extracted application files together. On first launch, configure the desired inference mode. **Windows 10/11 x64 and WebView2 Runtime are required.** The binaries are unsigned; verify the published checksum before running. No model is bundled by default, and offline evidence workflows do not depend on paid cloud inference.
+Use Windows 10/11 x64 with WebView2 Runtime. Verify the checksum before running. The [release notes](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.5) describe the source revision, local validation, and remaining clean-machine, upgrade, and antivirus checks.
 
-This release **does not include a new, separately packaged Collector download**. The older v0.5.0 Collector remains available below, but cross-version compatibility has not been certified.
+For the source and build instructions matching these binaries, use the [v0.6.0-rc.5 tag](https://github.com/Rookweld/FieldRook/tree/v0.6.0-rc.5), not the default branch. The tag is the source reference; the installer and portable ZIP are attached to the Release.
 
-For details, see the [v0.6.0-rc.2 release notes](RELEASE_NOTES_v0.6.0-rc.2.md) and [provider configuration](docs/PROVIDERS.md).
+No model is bundled by default. Offline evidence workflows do not require paid cloud inference. This release has no updated standalone Collector artifact; the older v0.5.0 Collector below is not certified for cross-version use.
+
+Older Windows test builds: [v0.6.0-rc.4](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.4) · [v0.6.0-rc.2](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.2).
 
 ### Previous Windows desktop pre-release — v0.6.0-rc.1
 
@@ -213,7 +214,7 @@ Security documentation: [FORGE privacy](docs/FORGE_PRIVACY.md) · [Tool boundari
 
 FieldRook was developed as part of the **[Meta Global AI Developer Hackathon 2026](https://dev.meta.ai/events/global-hackathon)**. This project is independent; participation is not an endorsement by Meta.
 
-## Validation and known limits
+## Historical validation and current limits
 
 For the historical **v0.5.0 / M026.1** release-candidate verification (plus green GitHub Actions on the merged source), the records show:
 
@@ -226,7 +227,7 @@ For the historical **v0.5.0 / M026.1** release-candidate verification (plus gree
 | Native packaged journey | Investigation, Collector import, export, and persistence exercised |
 | Security probes | 11 / 11 passed |
 
-These are **local release-candidate validation results**, not a claim that every user environment, Windows machine, AI provider, or troubleshooting problem has been certified.
+These are **historical** results, not the current Windows candidate or M046 status. See the [rc.5 release notes](https://github.com/Rookweld/FieldRook/releases/tag/v0.6.0-rc.5) for its own validation. They are not a claim that every user environment, Windows machine, AI provider, or troubleshooting problem has been certified.
 
 **Still to validate:** unsigned-binary reputation and antivirus behavior across vendors; Windows machines without WebView2; multi-machine field trials; upgrade-over-existing installation; selected elevated Collector categories; lower-end CPU-only local-model responsiveness; some performance combinations on other GPUs.
 
